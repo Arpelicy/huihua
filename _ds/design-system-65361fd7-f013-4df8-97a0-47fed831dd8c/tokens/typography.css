@@ -1,0 +1,61 @@
+/* 指尖灵感 — Typography tokens
+   Noto Sans SC (Google Fonts) as the primary CJK sans; falls back to the
+   native CJK stack for instant render before the webfont arrives.
+   Latin display labels ("eyebrows") are uppercase and letter-spaced.
+   Monospace (Consolas) is used for IDs, codes and schema field names. */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;800;900&display=swap');
+
+:root {
+  /* ---- Families ---- */
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei",
+    "Hiragino Sans GB", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: Consolas, "SF Mono", "Courier New", monospace;
+
+  /* base aliases */
+  --font-body: var(--font-sans);
+  --font-display: var(--font-sans);
+
+  /* ---- Weights ---- */
+  --weight-regular: 400;
+  --weight-medium: 600;
+  --weight-bold: 800;   /* the product leans heavily on 800 for UI emphasis */
+  --weight-black: 900;
+
+  /* ---- Type scale (px) ---- */
+  --text-hero: clamp(34px, 5vw, 60px); /* hero / page h1 */
+  --text-h1: 38px;
+  --text-h2: 24px;
+  --text-h3: 18px;
+  --text-lg: 17px;
+  --text-base: 15px;
+  --text-sm: 14px;
+  --text-xs: 13px;
+  --text-2xs: 12px;
+  --text-3xs: 11px;
+
+  /* ---- Line heights ---- */
+  --leading-tight: 1.04;
+  --leading-snug: 1.35;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+  --leading-loose: 1.8;
+
+  /* ---- Tracking ---- */
+  --tracking-eyebrow: 0.04em;
+  --tracking-normal: 0;
+
+  /* ---- Semantic roles ---- */
+  --role-hero-size: var(--text-hero);
+  --role-hero-weight: var(--weight-bold);
+  --role-hero-leading: var(--leading-tight);
+
+  --role-eyebrow-size: var(--text-2xs);
+  --role-eyebrow-weight: var(--weight-bold);
+  --role-eyebrow-transform: uppercase; /* @kind other */
+  --role-eyebrow-color: var(--coral);
+
+  --role-body-size: var(--text-base);
+  --role-body-leading: var(--leading-relaxed);
+  --role-body-color: var(--muted);
+}

@@ -1,0 +1,78 @@
+// 指尖灵感 v1.0.1 — demo catalog data, matching the live /user/catalog "先试这几款".
+window.NAIL_DATA = [
+  {
+    id: "cat-eye-diamond",
+    name: "璀璨猫眼钻饰美甲",
+    category: "猫眼",
+    price: 213,
+    subTag: "钻饰",
+    heat: 95,
+    image: "assets/nail-cat-eye.jpg",
+    definition: "深蓝猫眼叠钻饰点缀，光泽随光线流动，贵气又有记忆点，适合想要焦点感的场合。",
+    review: { name: "打工人小周", likes: 208, text: "自然光下的猫眼光泽感绝了，不浮夸但很有细节。" },
+  },
+  {
+    id: "plain-water",
+    name: "白开水美甲",
+    category: "冰透",
+    price: 150,
+    subTag: "显白",
+    heat: 94,
+    image: "assets/nail-ice.jpg",
+    definition: "冰透裸粉叠奶白，干净到像白开水，伪素颜显白，见家长面试都不踩雷。",
+    review: { name: "面试刚需选手", likes: 86, text: "伪素颜美甲天花板，干净又显白。" },
+  },
+  {
+    id: "baby-blue-cat-eye",
+    name: "baby蓝猫眼夏日甲",
+    category: "猫眼",
+    price: 138,
+    subTag: "夏日",
+    heat: 94,
+    image: "assets/nail-gradient.jpg",
+    definition: "baby 蓝猫眼配清透底，像夏日海面的光，清爽减龄，短甲也好看。",
+  },
+  {
+    id: "oil-paint-handpaint",
+    name: "抽象油画手绘美甲",
+    category: "手绘",
+    price: 183,
+    subTag: "显白",
+    heat: 92,
+    image: "assets/nail-cute.jpg",
+    definition: "奶杏底搭抽象油画手绘笔触，文艺又显白，独一无二的小众感。",
+    review: { name: "奶糖不加冰", likes: 312, text: "手绘笔触超细腻，上班做完全不突兀。" },
+  },
+  {
+    id: "lime-star-moon",
+    name: "青柠星月猫眼",
+    category: "猫眼",
+    price: 178,
+    subTag: "星月",
+    heat: 91,
+    image: "assets/nail-cat-eye.jpg",
+    definition: "冰透裸粉叠青柠绿猫眼，配鎏金星月线条，清透又贵气，通勤也不夸张。",
+  },
+  {
+    id: "premium-six",
+    name: "高级感美甲六选一",
+    category: "高级感",
+    price: 150,
+    subTag: "显白",
+    heat: 91,
+    image: "assets/nail-ice.jpg",
+    definition: "六款高级感配色任选，低饱和裸调显白，气质通勤首选。",
+  },
+];
+
+window.NAIL_NAV = [
+  { id: "catalog",       label: "首页",     route: "/user/catalog" },
+  { id: "style-library", label: "款式库",   route: "/user/style-library" },
+  { id: "quick-try-on",  label: "高仿真试戴", route: "/user/quick-try-on" },
+  { id: "precise-try-on",label: "定制试戴", route: "/user/precise-try-on" },
+  { id: "batch",         label: "一键试戴结果", route: "/user/batch-results" },
+  { id: "recommend",     label: "智能助手", route: "/user/recommend" },
+  { id: "want",          label: "我的",     route: "/user/want-list" },
+];
+
+window.NAIL_THEMES = ["猫眼显白", "通勤短甲", "冰透干净", "可爱手绘"];

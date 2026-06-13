@@ -1,0 +1,36 @@
+/* 指尖灵感 — Spacing & sizing tokens
+   The product uses an 8-ish px rhythm with comfortable 14–24px padding inside
+   panels and a generous 1180px content column. Touch targets never below 44px. */
+
+:root {
+  /* ---- Spacing scale ---- */
+  --space-1: 4px;
+  --space-2: 6px;
+  --space-3: 8px;
+  --space-4: 10px;
+  --space-5: 12px;
+  --space-6: 14px;
+  --space-7: 16px;
+  --space-8: 18px;
+  --space-9: 20px;
+  --space-10: 22px;
+  --space-12: 24px;
+  --space-14: 28px;
+  --space-16: 32px;
+  --space-18: 40px;
+  --space-20: 54px;
+
+  /* ---- Layout ---- */
+  --content-max: 1180px;       /* main column */
+  --content-gutter: 16px;      /* min side gutter */
+  --topbar-pad-y: 14px;
+  --topbar-pad-x: 32px;
+
+  /* ---- Control sizing ---- */
+  --control-min: 44px;         /* primary touch target floor */
+  --control-md: 42px;
+  --control-sm: 38px;
+  --control-xs: 34px;          /* dense chips / quick prompts */
+  --panel-pad: 24px;           /* standard panel padding */
+  --card-pad: 16px;            /* standard card-body padding */
+}

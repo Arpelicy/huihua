@@ -1,0 +1,65 @@
+/* 指尖灵感 — Color tokens
+   Source of truth: user-client/public/client/styles/pages.css :root
+   Warm, refined, feminine palette. Coral leads, jade supports, gold accents,
+   charcoal anchors. Everything sits on warm paper, never pure white pages. */
+
+:root {
+  /* ---- Brand / base hues ---- */
+  --coral: #d94f55;      /* primary brand accent — buttons-of-emphasis, eyebrows, alerts */
+  --coral-deep: #b13e48; /* hover / pressed coral */
+  --coral-tint: #fff4f0; /* coral-tinted surface (reviews, chips) */
+  --jade: #6c9a8b;       /* secondary / success / "selected" / AI avatar */
+  --jade-deep: #557d70;  /* hover jade */
+  --jade-tint: #eef3f0;  /* jade-tinted surface */
+  --plum: #7c4d66;       /* tertiary accent — sub-tags, code links */
+  --gold: #c49a4d;       /* premium accent — gradients, glints, gilt detail */
+  --charcoal: #34313a;   /* anchor — primary action bg, active tab, table head */
+
+  /* ---- Ink (text) ---- */
+  --ink: #221f26;        /* primary text */
+  --ink-soft: #4d454b;   /* body text inside bubbles/cards */
+  --muted: #6f6874;      /* secondary / meta text */
+  --rosewood: #7a5257;   /* warm brown — marketing copy, review names */
+
+  /* ---- Surfaces ---- */
+  --paper: #fffaf8;      /* warm page base */
+  --panel: #ffffff;      /* card / panel surface */
+  --panel-warm: #fffaf8; /* inset warm surface inside cards */
+  --line: #e8e0de;       /* hairline borders */
+  --line-dashed: #cdbfba;/* dashed upload / empty-state borders */
+
+  /* ---- On-color text ---- */
+  --on-coral: #ffffff;
+  --on-jade: #ffffff;
+  --on-charcoal: #ffffff;
+  --eyebrow-on-dark: #ffd9c7; /* coral eyebrow over photographic hero */
+
+  /* ---- Page background field (layered warm wash) ---- */
+  --bg-field:
+    linear-gradient(180deg, rgba(255, 250, 248, 0.94), rgba(246, 248, 244, 0.95)),
+    radial-gradient(circle at 16% 8%, rgba(217, 79, 85, 0.12), transparent 32%),
+    radial-gradient(circle at 88% 14%, rgba(108, 154, 139, 0.13), transparent 34%);
+
+  /* ---- Semantic aliases (prefer these in components) ---- */
+  --text-primary: var(--ink);
+  --text-body: var(--ink-soft);
+  --text-secondary: var(--muted);
+  --text-accent: var(--coral);
+
+  --surface-page: var(--paper);
+  --surface-card: var(--panel);
+  --surface-inset: var(--panel-warm);
+  --surface-tint: var(--coral-tint);
+
+  --border-default: var(--line);
+  --border-dashed: var(--line-dashed);
+
+  --action-primary-bg: var(--charcoal);
+  --action-primary-fg: var(--on-charcoal);
+  --action-emphasis-bg: var(--coral);
+  --action-emphasis-fg: var(--on-coral);
+  --action-positive-bg: var(--jade);
+  --action-positive-fg: var(--on-jade);
+
+  --focus-ring: rgba(217, 79, 85, 0.45);
+}

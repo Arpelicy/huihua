@@ -1,0 +1,446 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/content/**",
+              "components/core/**",
+              "components/feedback/**",
+              "components/forms/**",
+              "components/navigation/**",
+              "ui_kits/tryon-website/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Noto Sans SC))/i]",
+        "message": "Font not provided by the design system. Available: Noto Sans SC."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Avatar'] > JSXAttribute > JSXIdentifier[name!=/^(?:kind|children|key|ref|className|style|children)$/]",
+        "message": "<Avatar> doesn't accept that prop. Declared props: kind, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Avatar'] > JSXAttribute[name.name='kind'] > Literal[value!=/^(?:ai|user)$/]",
+        "message": "<Avatar> kind must be one of 'ai' | 'user'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|children|key|ref|className|style|children)$/]",
+        "message": "<Badge> doesn't accept that prop. Declared props: variant, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:tint|solid|warm)$/]",
+        "message": "<Badge> variant must be one of 'tint' | 'solid' | 'warm'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|selected|disabled|fullWidth|as|children|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, selected, disabled, fullWidth, as, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|emphasis|positive|secondary|ghost)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'emphasis' | 'positive' | 'secondary' | 'ghost'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md)$/]",
+        "message": "<Button> size must be one of 'sm' | 'md'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='as'] > Literal[value!=/^(?:button|a)$/]",
+        "message": "<Button> as must be one of 'button' | 'a'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ChatBubble'] > JSXAttribute > JSXIdentifier[name!=/^(?:kind|children|key|ref|className|style|children)$/]",
+        "message": "<ChatBubble> doesn't accept that prop. Declared props: kind, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ChatBubble'] > JSXAttribute[name.name='kind'] > Literal[value!=/^(?:ai|user)$/]",
+        "message": "<ChatBubble> kind must be one of 'ai' | 'user'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Dialog'] > JSXAttribute > JSXIdentifier[name!=/^(?:open|onClose|width|children|key|ref|className|style|children)$/]",
+        "message": "<Dialog> doesn't accept that prop. Declared props: open, onClose, width, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='NailCardReview'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|text|likes|key|ref|className|style|children)$/]",
+        "message": "<NailCardReview> doesn't accept that prop. Declared props: name, text, likes."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Panel'] > JSXAttribute > JSXIdentifier[name!=/^(?:inset|pad|children|key|ref|className|style|children)$/]",
+        "message": "<Panel> doesn't accept that prop. Declared props: inset, pad, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Pill'] > JSXAttribute > JSXIdentifier[name!=/^(?:active|children|key|ref|className|style|children)$/]",
+        "message": "<Pill> doesn't accept that prop. Declared props: active, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ProgressBar'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|label|showPercent|key|ref|className|style|children)$/]",
+        "message": "<ProgressBar> doesn't accept that prop. Declared props: value, label, showPercent."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SearchBar'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|onChange|onSubmit|placeholder|key|ref|className|style|children)$/]",
+        "message": "<SearchBar> doesn't accept that prop. Declared props: value, onChange, onSubmit, placeholder."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='TabItem'] > JSXAttribute > JSXIdentifier[name!=/^(?:id|label|key|ref|className|style|children)$/]",
+        "message": "<TabItem> doesn't accept that prop. Declared props: id, label."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Tag'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|children|key|ref|className|style|children)$/]",
+        "message": "<Tag> doesn't accept that prop. Declared props: variant, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Tag'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|sub)$/]",
+        "message": "<Tag> variant must be one of 'primary' | 'sub'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Toast'] > JSXAttribute > JSXIdentifier[name!=/^(?:message|actionLabel|onAction|show|key|ref|className|style|children)$/]",
+        "message": "<Toast> doesn't accept that prop. Declared props: message, actionLabel, onAction, show."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='UploadBox'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|label|hint|guideSrc|filled|children|key|ref|className|style|children)$/]",
+        "message": "<UploadBox> doesn't accept that prop. Declared props: variant, label, hint, guideSrc, filled, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='UploadBox'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:default|hand)$/]",
+        "message": "<UploadBox> variant must be one of 'default' | 'hand'."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Avatar": {
+        "replaces": []
+      },
+      "Badge": {
+        "replaces": []
+      },
+      "Button": {
+        "replaces": []
+      },
+      "ChatBubble": {
+        "replaces": []
+      },
+      "Dialog": {
+        "replaces": []
+      },
+      "NailCardReview": {
+        "replaces": []
+      },
+      "Panel": {
+        "replaces": []
+      },
+      "Pill": {
+        "replaces": []
+      },
+      "ProgressBar": {
+        "replaces": []
+      },
+      "SearchBar": {
+        "replaces": []
+      },
+      "TabItem": {
+        "replaces": []
+      },
+      "Tag": {
+        "replaces": []
+      },
+      "Toast": {
+        "replaces": []
+      },
+      "UploadBox": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--action-emphasis-bg",
+      "--action-emphasis-fg",
+      "--action-positive-bg",
+      "--action-positive-fg",
+      "--action-primary-bg",
+      "--action-primary-fg",
+      "--bg-field",
+      "--blur-bar",
+      "--border-accent",
+      "--border-dash",
+      "--border-dashed",
+      "--border-default",
+      "--border-hairline",
+      "--card-pad",
+      "--charcoal",
+      "--content-gutter",
+      "--content-max",
+      "--control-md",
+      "--control-min",
+      "--control-sm",
+      "--control-xs",
+      "--coral",
+      "--coral-deep",
+      "--coral-tint",
+      "--dur-fast",
+      "--dur-med",
+      "--dur-slow",
+      "--ease-standard",
+      "--eyebrow-on-dark",
+      "--focus-ring",
+      "--font-body",
+      "--font-display",
+      "--font-mono",
+      "--font-sans",
+      "--gold",
+      "--grad-progress",
+      "--grad-spectrum",
+      "--ink",
+      "--ink-soft",
+      "--jade",
+      "--jade-deep",
+      "--jade-tint",
+      "--leading-loose",
+      "--leading-normal",
+      "--leading-relaxed",
+      "--leading-snug",
+      "--leading-tight",
+      "--line",
+      "--line-dashed",
+      "--muted",
+      "--on-charcoal",
+      "--on-coral",
+      "--on-jade",
+      "--panel",
+      "--panel-pad",
+      "--panel-warm",
+      "--paper",
+      "--plum",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-nail",
+      "--radius-pill",
+      "--radius-sm",
+      "--radius-xl",
+      "--radius-xs",
+      "--role-body-color",
+      "--role-body-leading",
+      "--role-body-size",
+      "--role-eyebrow-color",
+      "--role-eyebrow-size",
+      "--role-eyebrow-transform",
+      "--role-eyebrow-weight",
+      "--role-hero-leading",
+      "--role-hero-size",
+      "--role-hero-weight",
+      "--rosewood",
+      "--shadow",
+      "--shadow-lg",
+      "--shadow-md",
+      "--shadow-sm",
+      "--shadow-xl",
+      "--shadow-xs",
+      "--space-1",
+      "--space-10",
+      "--space-12",
+      "--space-14",
+      "--space-16",
+      "--space-18",
+      "--space-2",
+      "--space-20",
+      "--space-3",
+      "--space-4",
+      "--space-5",
+      "--space-6",
+      "--space-7",
+      "--space-8",
+      "--space-9",
+      "--surface-card",
+      "--surface-inset",
+      "--surface-page",
+      "--surface-tint",
+      "--text-2xs",
+      "--text-3xs",
+      "--text-accent",
+      "--text-base",
+      "--text-body",
+      "--text-h1",
+      "--text-h2",
+      "--text-h3",
+      "--text-hero",
+      "--text-lg",
+      "--text-primary",
+      "--text-secondary",
+      "--text-sm",
+      "--text-xs",
+      "--topbar-pad-x",
+      "--topbar-pad-y",
+      "--tracking-eyebrow",
+      "--tracking-normal",
+      "--transition-base",
+      "--weight-black",
+      "--weight-bold",
+      "--weight-medium",
+      "--weight-regular"
+    ],
+    "tokenKinds": {
+      "--coral": "color",
+      "--coral-deep": "color",
+      "--coral-tint": "color",
+      "--jade": "color",
+      "--jade-deep": "color",
+      "--jade-tint": "color",
+      "--plum": "color",
+      "--gold": "color",
+      "--charcoal": "color",
+      "--ink": "color",
+      "--ink-soft": "color",
+      "--muted": "color",
+      "--rosewood": "color",
+      "--paper": "color",
+      "--panel": "color",
+      "--panel-warm": "color",
+      "--line": "color",
+      "--line-dashed": "color",
+      "--on-coral": "color",
+      "--on-jade": "color",
+      "--on-charcoal": "color",
+      "--eyebrow-on-dark": "color",
+      "--bg-field": "color",
+      "--text-primary": "font",
+      "--text-body": "font",
+      "--text-secondary": "font",
+      "--text-accent": "font",
+      "--surface-page": "color",
+      "--surface-card": "color",
+      "--surface-inset": "color",
+      "--surface-tint": "color",
+      "--border-default": "color",
+      "--border-dashed": "color",
+      "--action-primary-bg": "color",
+      "--action-primary-fg": "color",
+      "--action-emphasis-bg": "color",
+      "--action-emphasis-fg": "color",
+      "--action-positive-bg": "color",
+      "--action-positive-fg": "color",
+      "--focus-ring": "color",
+      "--font-sans": "font",
+      "--font-mono": "font",
+      "--font-body": "font",
+      "--font-display": "font",
+      "--weight-regular": "font",
+      "--weight-medium": "font",
+      "--weight-bold": "font",
+      "--weight-black": "font",
+      "--text-hero": "font",
+      "--text-h1": "font",
+      "--text-h2": "font",
+      "--text-h3": "font",
+      "--text-lg": "font",
+      "--text-base": "font",
+      "--text-sm": "font",
+      "--text-xs": "font",
+      "--text-2xs": "font",
+      "--text-3xs": "font",
+      "--leading-tight": "font",
+      "--leading-snug": "font",
+      "--leading-normal": "font",
+      "--leading-relaxed": "font",
+      "--leading-loose": "font",
+      "--tracking-eyebrow": "font",
+      "--tracking-normal": "font",
+      "--role-hero-size": "spacing",
+      "--role-hero-weight": "font",
+      "--role-hero-leading": "font",
+      "--role-eyebrow-size": "spacing",
+      "--role-eyebrow-weight": "font",
+      "--role-eyebrow-transform": "other",
+      "--role-eyebrow-color": "color",
+      "--role-body-size": "spacing",
+      "--role-body-leading": "font",
+      "--role-body-color": "color",
+      "--space-1": "spacing",
+      "--space-2": "spacing",
+      "--space-3": "spacing",
+      "--space-4": "spacing",
+      "--space-5": "spacing",
+      "--space-6": "spacing",
+      "--space-7": "spacing",
+      "--space-8": "spacing",
+      "--space-9": "spacing",
+      "--space-10": "spacing",
+      "--space-12": "spacing",
+      "--space-14": "spacing",
+      "--space-16": "spacing",
+      "--space-18": "spacing",
+      "--space-20": "spacing",
+      "--content-max": "spacing",
+      "--content-gutter": "spacing",
+      "--topbar-pad-y": "spacing",
+      "--topbar-pad-x": "spacing",
+      "--control-min": "spacing",
+      "--control-md": "spacing",
+      "--control-sm": "spacing",
+      "--control-xs": "spacing",
+      "--panel-pad": "spacing",
+      "--card-pad": "spacing",
+      "--radius-xs": "radius",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-lg": "radius",
+      "--radius-xl": "radius",
+      "--radius-pill": "radius",
+      "--radius-nail": "radius",
+      "--border-hairline": "color",
+      "--border-dash": "color",
+      "--border-accent": "color",
+      "--shadow-xs": "shadow",
+      "--shadow-sm": "shadow",
+      "--shadow-md": "shadow",
+      "--shadow-lg": "shadow",
+      "--shadow-xl": "shadow",
+      "--shadow": "shadow",
+      "--grad-spectrum": "color",
+      "--grad-progress": "color",
+      "--blur-bar": "other",
+      "--ease-standard": "other",
+      "--dur-fast": "other",
+      "--dur-med": "other",
+      "--dur-slow": "other",
+      "--transition-base": "color"
+    },
+    "fontFamilies": [
+      "Noto Sans SC"
+    ]
+  }
+}

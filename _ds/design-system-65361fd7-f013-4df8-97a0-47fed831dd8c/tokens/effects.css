@@ -1,0 +1,43 @@
+/* 指尖灵感 — Radii, borders, shadows & motion
+   Almost everything uses an 8px radius. Pills/tabs are 7px; badges & progress
+   tracks are fully rounded (999px). Nail thumbnails use an organic nail-shaped
+   radius. Shadows are soft and warm-tinted (rgba(47,36,38,...)) — never grey,
+   never harsh. Motion is short and eased; no bounces. */
+
+:root {
+  /* ---- Radii ---- */
+  --radius-xs: 6px;
+  --radius-sm: 7px;   /* pills, tabs, small chips */
+  --radius-md: 8px;   /* the default — cards, panels, buttons, inputs, dialogs */
+  --radius-lg: 14px;
+  --radius-xl: 26px;  /* embedded try-on frame */
+  --radius-pill: 999px;
+  --radius-nail: 80px 80px 34px 34px; /* organic nail-tip shape */
+
+  /* ---- Borders ---- */
+  --border-hairline: 1px solid var(--line);
+  --border-dash: 1px dashed var(--line-dashed);
+  --border-accent: 3px solid var(--coral); /* review left-rule */
+
+  /* ---- Shadows (warm-tinted) ---- */
+  --shadow-xs: 0 8px 24px rgba(47, 36, 38, 0.08);
+  --shadow-sm: 0 10px 28px rgba(47, 36, 38, 0.06);
+  --shadow-md: 0 12px 36px rgba(47, 36, 38, 0.08);
+  --shadow-lg: 0 14px 45px rgba(47, 36, 38, 0.08);
+  --shadow-xl: 0 22px 70px rgba(47, 36, 38, 0.13); /* hero / dialog / data-hero */
+  --shadow: var(--shadow-xl); /* legacy alias matching the source */
+
+  /* ---- Decorative gradients ---- */
+  --grad-spectrum: conic-gradient(from 150deg, var(--coral), var(--gold), var(--jade), var(--plum), var(--coral)); /* brand mark */
+  --grad-progress: linear-gradient(90deg, var(--coral), var(--gold), var(--jade)); /* progress bar */
+
+  /* ---- Blur (frosted topbar / toasts) ---- */
+  --blur-bar: blur(18px); /* @kind other */
+
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.2, 0.6, 0.2, 1); /* @kind other */
+  --dur-fast: 0.2s;  /* @kind other */
+  --dur-med: 0.24s;  /* @kind other */
+  --dur-slow: 0.28s; /* @kind other */
+  --transition-base: all var(--dur-fast) ease;
+}
